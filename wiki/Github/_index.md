@@ -6,10 +6,10 @@ tags: [github, index, repos]
 
 # Github Repo 分析總索引
 
-> 257 篇 GitHub repo 分析文章，按既有主題及 AI-一人公司分類（依索引文章列計數）
+> 258 篇 GitHub repo 分析文章，按既有主題及 AI-一人公司分類（依索引文章列計數）
 > 🔬 深度分析（repo-intel / repomix 五引擎）｜📎 簡單留存（Web Clipper / README）
 > ✅ 已安裝 ｜⏳ 觀望 ｜❌ 不適合 ｜📌 參考
-> 最後更新：2026-11-17
+> 最後更新：2026-11-26
 
 ---
 
@@ -41,7 +41,7 @@ tags: [github, index, repos]
 
 ---
 
-## 🤖 AI Agent 框架（28 篇）
+## 🤖 AI Agent 框架（29 篇）
 
 | Repo | 深度 | 狀態 | 說明 |
 |------|------|------|------|
@@ -73,6 +73,7 @@ tags: [github, index, repos]
 | [[Github/repos/storm — LLM 自動研究與維基文章生成系統\|storm]] | 🔬 | ⏳ | 30.4K⭐ MIT；史丹福 OVAL 官方（NAACL/EMNLP 2024 雙論文）：主題→多視角提問＋模擬「維基編輯×專家」對話→大綱→帶引用長文的四段可斷點管線；Co-STORM 加人機圓桌＋心智圖。供應鏈五項全綠（標準 setuptools、12 相依全實、呼叫面全為文件化 API）。與 repo-intel/article-decode 產線高度同域，判 ⏳：需求已被 research-deep 覆蓋＋停更逾一年（dspy 釘死 2.4.9）＋方法論三招（視角提問/對話式追問/大綱先行）讀完即吸收；真正獨有是 VectorRM 錨定自有語料生成——升級觸發＝出現「以自有教材語料批量產長文」需求。社群提醒：抽掉檢索的 STORM prompt 是幻覺製造機 |
 | [[Github/repos/TencentDB-Agent-Memory — 騰訊四層記憶架構的 AI Agent 記憶中樞\|TencentDB-Agent-Memory]] | 🔬 | ❌ | 10.1K⭐ 實質 MIT（`licenseInfo=other` 是 Tencent 制式前言干擾偵測器）；四層長期記憶 L0 原始對話→L1 原子事實（sqlite-vec+FTS5）→L2 場景塊 `.md`→L3 用戶畫像，可反向追溯證據鏈；短期記憶把工具日誌卸載外部檔、上下文只留帶狀態/依賴/節點 ID 的 Mermaid 任務圖。**四項技術宣稱全 Confirmed**（`src/core/store/sqlite.ts:20711,20798`），SQLite local-first 屬實（僅 Hermes Docker 快啟預設 LLM 端點指向騰訊雲 DeepSeek，可覆蓋），供應鏈五項全綠＋`SKILL.md` 逐字讀無自動行為指令。**判 ❌ 的是結構與安全不是技術**：①**三分支＝三產品且互無共同祖先**（`gh api compare` 回 `No common ancestor`）——`main` v0.3.6 是 OpenClaw/Hermes 外掛、`feat/server` 才是 `releases/latest` 認定的 v1.0.1、而 **GitHub 預設分支 `feat/server_team` 是 `prerelease:true` 的 v2.0.0-beta.1**，`git clone` 裸指令拿到的正是 beta ②**唯一能接 Claude Code 的 MemoryProxy 正是 issue #672 漏洞所在**（外部研究者 2026-08-01 提報，OPEN）：`admin-auth.ts:8` 逐字 `if (!expected) return "ok"` ＝token 未設即全開的 fail-open、`rate-limits.ts` 全檔查無 `checkAdminAuth`，2026-08-02 對 HEAD 新鮮複驗**兩個 CRITICAL 均未修** ③功能與既有 claude-mem 重疊，官方 benchmark（PersonaMem 召回 29.63%→79.07%）零第三方複現、錯誤記憶/跨專案污染/記憶刪除四個失敗面零案例。社群：345 open PR 但全歷史合併率僅 8.85%，同一批 bug 被 5-10 個一次性作者重做（疑校園獎勵型湧入）；⚠️ `/contributors` 與 `/commits` 因預設分支是孤兒分支而嚴重失真不可引用。復查觸發＝#672 關閉且 fail-open 分支移除＋v2.0.0 脫離 prerelease |
 | [[Github/repos/dashi-taskboard — 嵌入 Codex 的本地優先任務看板\|dashi-taskboard]] | 🔬 | ⏳ | 169⭐ **無 LICENSE**；「大师的AI小灶」出品的 Codex 任務看板（自稱 Codex Taskboard）：Node22 零依賴後端（node:sqlite）＋React19，CDP 注入嵌進 Codex 桌面版（macOS 為主）＋manage-taskboard Skill 讓 agent 用 taskctl 管 issue 全生命週期（樂觀鎖併發領單＋CODEX_THREAD_ID 歸因）；AI Chat 走本機 codex app-server 不碰 API key。供應鏈五項乾淨（無遙測/無 install hook/Repomix 綠）但無 lockfile/無 release/無 CI，上線 10 天單人衝刺；LAN 模式預設 0.0.0.0 零認證。升級＝補 license 出 release，或雙 AI 工作流出現多 issue 併發派工需求；放棄＝六個月無 commit |
+| [[Github/repos/llm-council — Karpathy 多模型議會問答與 yongli-council 血緣比較\|llm-council]] | 🔬 | ❌ | 27K⭐ **無 LICENSE**；Karpathy 的週末玩具，建立當晚 5 個 commit 後停更、79 PR 零合併。四家模型作答→匿名互評排名→主席整合。讀碼發現：主席看得到模型真名卻沒有對照表、代號順序固定、每個模型也評自己、後端 0.0.0.0 零驗證；預設四個模型有兩個（含主席）已從 OpenRouter 目錄消失。不裝 app，**方法已在本機**：yongli-council 是它經 Lehmann skill 版的第三代。附三代逐項對照、14 場 yongli 實際紀錄統計（「最強」票自投 52.9%，基準 20%）與四個回寫候選。**📌 可借**：`backend/council.py` 第二階段「先評語、最後固定格式交排名」的提示詞結構 |
 
 ---
 
