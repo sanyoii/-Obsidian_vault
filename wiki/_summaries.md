@@ -51,6 +51,30 @@
 
 ---
 
+## [[水球流軟體設計模式精通之旅/重學計畫|重學計畫]]
+**標籤：** `#設計模式` `#水球軟體學院` `#learning` `#學習計畫`
+**摘要：** 套用十倍速學習系統的重學入口。五級學習階梯以挑戰題當升級里程碑；資源只用課程重點整理、原始影片、Force 句型、挑戰題與 NotebookLM 筆記本；核心 20 小時排成 10 單元（OADP→OOA→OOD→C.A.→策略＋DIP→樣板→策略 vs 責任鏈→觀察者／指令／狀態→架構邊界），最終專案為大老二。單元 1 有完整目標、材料、練習、考試與 5 題複習題；附學習紀錄表與 7 處筆記矛盾。時間為暫定，尚無學員作答。
+**來源：** 本資料夾筆記、`D:/claude/infra/brain-docs/course/`、[[AI-Prompts/十倍速學習系統-Prompts]]
+**建立：** 2026-12-03
+
+---
+
+## [[水球流軟體設計模式精通之旅/速查表|速查表]]
+**標籤：** `#設計模式` `#水球軟體學院` `#速查表`
+**摘要：** 5 分鐘一頁複習：OADP 流程圖與各段完成度、OOA 單句分析五步、OOD 先求跑再求好、DIP 三步驟、C.A. 咒語、六種 Force 類型→模式對照與關鍵句型、9 條課程點名的常見錯誤、動手前檢查清單與 5 題快問快答。每條附來源筆記行號；矛盾處採課程原文版本。
+**來源：** 00 總整理、01 底層思路、02 C.A.、04 Big 2、Force 關鍵句型合輯
+**建立：** 2026-12-03
+
+---
+
+## [[水球流軟體設計模式精通之旅/挑戰題與我的作業|挑戰題與我的作業]]
+**標籤：** `#設計模式` `#水球軟體學院` `#挑戰題` `#作業`
+**摘要：** 25 個挑戰檔去重後 22 題的章節、星等、練習模式與檔名；使用者作業只有 Ch1 Uno 與 Ch2 RPG（Astah 原檔、自畫 PNG、Gemini／Claude 參考版，含一組 md5 重複檔）；舊 RPG wiki 作答為未批改 AI 草稿。另列可讀與空殼的 Intro／Force／補帖，及逐字稿第 1 章檔名節號少 1 的錯位。
+**來源：** `D:/claude/infra/brain-docs/course/`、`D:/MyCodes/WaterBall/`、`C:/Users/sanyo/Downloads/`
+**建立：** 2026-12-03
+
+---
+
 ## [[QA/Web3-Crypto-QA-入門學習包|Web3／Crypto QA 入門學習包]]
 **標籤：** `#QA` `#Web3` `#Crypto` `#learning` `#smart-contracts`
 **摘要：** Learning Assistant 整理的入門包：以不可逆、公開、真實資產與 gas、permissionless 對手為心智模型；含 Web2 vs Web3 QA 對照、七個核心觀念（不可變性、gas／finality、錢包簽章與 approve、風險地圖、ERC 標準、橋／oracle／L2、QA vs audit）、1–2 週學習路徑與五題驗收。來源以 ethereum.org、Solidity、OWASP SCS、EIP-20／721、Foundry invariant、MetaMask 簽章釣魚說明為主。僅防禦／QA 高層觀念，不含 exploit PoC；OWASP Top 10 頁曾抓取失敗，細節以官網為準。

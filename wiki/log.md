@@ -215,3 +215,10 @@
 - `2026-09-29 | CREATE | 區塊鏈與 Web3 QA 課程` | 新增20週規劃入口及第1週教材、診斷與作業、參考解答，共4檔；同步Web3分類、主索引、摘要與關聯。Python範例與錯誤情境檢查exit 0，16個教材連結可解析，4檔tone lint退0。學習者尚未作答，第2–20週尚為規劃；未刷新全庫索引或gbrain，未提交或發布。
 
 2026-10-26 | INTEGRATE | RiskQADemoSite v0.3.0 → Templates/QA/ | 九份固定版本參考副本、雙語示例連結、導航與副本完整性檢查；不改歷史案件與 Run。
+
+- `2026-12-03 | CREATE | 十倍速學習系統＋水球重學計畫` | 新增 AI-Prompts/十倍速學習系統-Prompts（動區 BlockTempo 文章 6 個 Prompt 串成流程）與水球流資料夾 3 檔：重學計畫、速查表、挑戰題與我的作業；學習包與課程總覽加入口連結；更新主索引、摘要、關聯圖、AI-Prompts 索引。補回 55 個課程重點整理附件到 raw/sources/軟體設計模式精通之旅-課程影片重點整理/（自 D:/軟體設計模式精通之旅 複製），並在 .gitignore 排除該資料夾（付費教材，repo 為 public）。學員尚未作答；未提交或推送。
+
+- `2026-12-03 | BUILD | 水球課程 HTML` | 新增 scripts/build-course-html.py，把水球流資料夾 46 篇筆記＋十倍速學習系統轉成 48 頁靜態 HTML（版面沿用 test-status QA 範本），輸出 output/水球設計模式-html/（含 42 個 PDF／圖解附件，已在 .gitignore 排除）。內部連結、圖片與錨點 6090 處全數可解析；手機寬度無橫向捲動。筆記更新後重跑腳本即可。未提交或推送。
+
+- `2026-12-03 | PUBLISH | 水球課程 HTML → claude.ai 私人網頁` | https://claude.ai/artifact/ViniD9oEz72Ge4M352koH4 ；由 `build-course-html.py --artifact` 產生（英數檔名、無 PDF、無列印鈕），新增 scripts/check-course-html.py 檢查連結與發佈規格（舊輸出跑出 85 項失敗、發佈版 0 項）。72 檔；圖解 24 張已逐張看過，PDF 不上傳只留本機版。
+- `2026-12-03 | MOVE | 課程讀本腳本 → 公司課程設計師` | build-course-html.py／check-course-html.py 改成讀設定檔的通用版，搬到 D:/Codex/AI-一人公司/skills/curriculum-designer/scripts/；水球分組改放 scripts/course-html/水球設計模式.json。新舊輸出比對只差措辭與一個換行，兩版檢查皆 0 問題。重建指令記在 [[AI-Prompts/十倍速學習系統-Prompts]]。未提交或推送。
