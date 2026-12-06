@@ -222,3 +222,4 @@
 
 - `2026-12-03 | PUBLISH | 水球課程 HTML → claude.ai 私人網頁` | https://claude.ai/artifact/ViniD9oEz72Ge4M352koH4 ；由 `build-course-html.py --artifact` 產生（英數檔名、無 PDF、無列印鈕），新增 scripts/check-course-html.py 檢查連結與發佈規格（舊輸出跑出 85 項失敗、發佈版 0 項）。72 檔；圖解 24 張已逐張看過，PDF 不上傳只留本機版。
 - `2026-12-03 | MOVE | 課程讀本腳本 → 公司課程設計師` | build-course-html.py／check-course-html.py 改成讀設定檔的通用版，搬到 D:/Codex/AI-一人公司/skills/curriculum-designer/scripts/；水球分組改放 scripts/course-html/水球設計模式.json。新舊輸出比對只差措辭與一個換行，兩版檢查皆 0 問題。重建指令記在 [[AI-Prompts/十倍速學習系統-Prompts]]。未提交或推送。
+- `2026-12-06 | CREATE | 馬斯克九做法 — 採用分析與素材` | 新增 AI-一人公司/ 兩頁：四家公司採用分析（含軟體公司 134 題分類）、素材與來源（影片只讀到自動字幕）；更新資料夾索引、主索引、摘要與關聯。保密案件內容未放入；尚未提交。
